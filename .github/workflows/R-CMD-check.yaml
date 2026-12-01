@@ -59,10 +59,14 @@ jobs:
           use-public-rspm: true
           extra-repositories: https://spang-lab.r-universe.dev
 
+      # On Windows with oldrel-4 there is no binary of the optional Rust backend
+      # 'mdrb', and building it from source fails at link time (the Rust
+      # toolchain of the runner needs a newer linker than Rtools42 provides).
+      # So 'mdrb' is ignored there; its tests skip themselves.
       - name: Set up R Dependencies
         uses: r-lib/actions/setup-r-dependencies@v2
         with:
-          extra-packages: any::rcmdcheck
+          extra-packages: "${{ (runner.os == 'Windows' && matrix.config.r == 'oldrel-4') && 'any::rcmdcheck, mdrb=?ignore' || 'any::rcmdcheck' }}"
           needs: check
 
       # The Rust backend 'mdrb' is optional. R-Universe ships pre-built

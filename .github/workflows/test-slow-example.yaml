@@ -52,7 +52,8 @@ jobs:
       - name: Set up R dependencies
         uses: r-lib/actions/setup-r-dependencies@v2
         with: {
-          extra-packages: "any::rcmdcheck",
+          # No 'mdrb' on Windows with oldrel-4, see R-CMD-check.yaml.
+          extra-packages: "${{ (runner.os == 'Windows' && matrix.config.r == 'oldrel-4') && 'any::rcmdcheck, mdrb=?ignore' || 'any::rcmdcheck' }}",
           needs: "check"
         }
 
