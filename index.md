@@ -1,5 +1,10 @@
 # metabodecon
 
+> This package was renamed to metabodeconplus. Development continues at
+> <https://github.com/spang-lab/metabodeconplus>. Install the successor
+> with `install.packages("metabodeconplus")`. This repository is
+> archived and no longer maintained.
+
 A framework for deconvolution, alignment and postprocessing of 1D NMR
 spectra, resulting in a data matrix of aligned signal integrals. The
 deconvolution part uses the algorithm described in [Koh et

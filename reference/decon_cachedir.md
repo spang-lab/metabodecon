@@ -23,5 +23,5 @@ Path to the shared temporary cache directory for deconvolution.
 
 ``` r
 decon_cachedir()
-#> [1] "/tmp/Rtmp4k99dS/metabodecon/cache/deconvs"
+#> [1] "/tmp/Rtmp8mAB1R/metabodecon/cache/deconvs"
 ```

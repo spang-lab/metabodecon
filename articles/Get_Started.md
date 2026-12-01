@@ -61,22 +61,21 @@ selected signal-free region (SFR) and water signal half-width (WSHW)
 answer both questions with `y`. If adjustments are needed, you can
 respond with `n` and input the correct values.
 
-![\<strong\>Figure 1.\</strong\> The first spectrum of the Sim dataset.
-The x-Axis gives the chemical shift of each datapoint in parts per
-million (ppm). The y-Axis gives the signal intensity of each datapoint
-in arbitrary units (au). The signal free regions are shown as green
-rectangles in the left plot. The water signal region, usually shown as
-blue rectangle, is shown in the right plot. Because the water signal
-half width is set to zero in this case, the rectangle collapses to a
-vertical
-line.](Get_Started_files/figure-html/fig-deconvolute-1.png)![\<strong\>Figure
-1.\</strong\> The first spectrum of the Sim dataset. The x-Axis gives
-the chemical shift of each datapoint in parts per million (ppm). The
-y-Axis gives the signal intensity of each datapoint in arbitrary units
-(au). The signal free regions are shown as green rectangles in the left
-plot. The water signal region, usually shown as blue rectangle, is shown
-in the right plot. Because the water signal half width is set to zero in
+![Figure 1. The first spectrum of the Sim dataset. The x-Axis gives the
+chemical shift of each datapoint in parts per million (ppm). The y-Axis
+gives the signal intensity of each datapoint in arbitrary units (au).
+The signal free regions are shown as green rectangles in the left plot.
+The water signal region, usually shown as blue rectangle, is shown in
+the right plot. Because the water signal half width is set to zero in
 this case, the rectangle collapses to a vertical
+line.](Get_Started_files/figure-html/fig-deconvolute-1.png)![Figure 1.
+The first spectrum of the Sim dataset. The x-Axis gives the chemical
+shift of each datapoint in parts per million (ppm). The y-Axis gives the
+signal intensity of each datapoint in arbitrary units (au). The signal
+free regions are shown as green rectangles in the left plot. The water
+signal region, usually shown as blue rectangle, is shown in the right
+plot. Because the water signal half width is set to zero in this case,
+the rectangle collapses to a vertical
 line.](Get_Started_files/figure-html/fig-deconvolute-2.png)
 
 **Figure 1.** The first spectrum of the Sim dataset. The x-Axis gives
@@ -130,17 +129,15 @@ Out of the 16 generated plots, the first two are shown as examples in
     should reduce the threshold `delta` in the call to
     [`generate_lorentz_curves()`](https://spang-lab.github.io/metabodecon/reference/generate_lorentz_curves.md).
 
-![\<strong\>Figure 2.\</strong\> Deconvolution results for the first two
-spectra of the Sim dataset. The raw SI (black), smoothed SI (blue), and
-superposition of Lorentz curves (red) are closely aligned, indicating
-that \<code\>smopts\</code\> and \<code\>delta\</code\> were chosen well
-and that the deconvolution was
-successful.](Get_Started_files/figure-html/fig-plot-spectrum-1.png)![\<strong\>Figure
-2.\</strong\> Deconvolution results for the first two spectra of the Sim
+![Figure 2. Deconvolution results for the first two spectra of the Sim
 dataset. The raw SI (black), smoothed SI (blue), and superposition of
-Lorentz curves (red) are closely aligned, indicating that
-\<code\>smopts\</code\> and \<code\>delta\</code\> were chosen well and
-that the deconvolution was
+Lorentz curves (red) are closely aligned, indicating that smopts and
+delta were chosen well and that the deconvolution was
+successful.](Get_Started_files/figure-html/fig-plot-spectrum-1.png)![Figure
+2. Deconvolution results for the first two spectra of the Sim dataset.
+The raw SI (black), smoothed SI (blue), and superposition of Lorentz
+curves (red) are closely aligned, indicating that smopts and delta were
+chosen well and that the deconvolution was
 successful.](Get_Started_files/figure-html/fig-plot-spectrum-2.png)
 
 **Figure 2.** Deconvolution results for the first two spectra of the Sim
@@ -183,19 +180,19 @@ consistent with each other, indicating that the alignment was
 successful. Notably, spectrum two has been shifted significantly to the
 left.
 
-![\<strong\>Figure 3.\</strong\> Overlay of the first eight deconvoluted
-spectra from the Sim dataset before alignment (left) and after alignment
-(right). The x-Axis gives the chemical shift of each datapoint in parts
-per million (ppm). The y-Axis gives the signal intensity of each
-datapoint in arbitrary units (au). All specta are pretty similar to each
-other except for Spectrum 2, which got shifted approx. 0.01 ppm to the
-right.](Get_Started_files/figure-html/fig-align-1.png)![\<strong\>Figure
-3.\</strong\> Overlay of the first eight deconvoluted spectra from the
-Sim dataset before alignment (left) and after alignment (right). The
-x-Axis gives the chemical shift of each datapoint in parts per million
-(ppm). The y-Axis gives the signal intensity of each datapoint in
-arbitrary units (au). All specta are pretty similar to each other except
-for Spectrum 2, which got shifted approx. 0.01 ppm to the
+![Figure 3. Overlay of the first eight deconvoluted spectra from the Sim
+dataset before alignment (left) and after alignment (right). The x-Axis
+gives the chemical shift of each datapoint in parts per million (ppm).
+The y-Axis gives the signal intensity of each datapoint in arbitrary
+units (au). All specta are pretty similar to each other except for
+Spectrum 2, which got shifted approx. 0.01 ppm to the
+right.](Get_Started_files/figure-html/fig-align-1.png)![Figure 3.
+Overlay of the first eight deconvoluted spectra from the Sim dataset
+before alignment (left) and after alignment (right). The x-Axis gives
+the chemical shift of each datapoint in parts per million (ppm). The
+y-Axis gives the signal intensity of each datapoint in arbitrary units
+(au). All specta are pretty similar to each other except for Spectrum 2,
+which got shifted approx. 0.01 ppm to the
 right.](Get_Started_files/figure-html/fig-align-2.png)
 
 **Figure 3.** Overlay of the first eight deconvoluted spectra from the

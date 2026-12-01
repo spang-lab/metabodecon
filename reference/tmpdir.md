@@ -38,7 +38,7 @@ Returns the path to the temporary session directory.
 
 ``` r
 tmpdir()
-#> [1] "/tmp/Rtmp4k99dS/metabodecon"
+#> [1] "/tmp/Rtmp8mAB1R/metabodecon"
 tmpdir("simulate_spectra")
-#> [1] "/tmp/Rtmp4k99dS/metabodecon/simulate_spectra"
+#> [1] "/tmp/Rtmp8mAB1R/metabodecon/simulate_spectra"
 ```

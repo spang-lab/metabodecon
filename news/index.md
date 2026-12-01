@@ -1,5 +1,16 @@
 # Changelog
 
+## metabodecon 1.7.2
+
+- The package was renamed to
+  [metabodeconplus](https://github.com/spang-lab/metabodeconplus), where
+  development continues. This is the last version of metabodecon; its
+  repository is archived.
+
+- Creating the pool of worker processes (`nworkers > 1`) no longer fails
+  if the randomly chosen port is taken by another process. It is now
+  tried up to five times, each time with another port.
+
 ## metabodecon 1.7.1
 
 - Fixed `R CMD check` failures on CI configurations where the optional
