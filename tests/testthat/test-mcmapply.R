@@ -25,3 +25,18 @@ test_that("mcmapply works", {
     expect_equal(x4, list(3, 4, 3, 4))
     expect_equal(x5, list(3, 4))
 })
+
+test_that("make_cluster tries again if the port is taken", {
+    n <- 0
+    local_mocked_bindings(
+        makeCluster = function(nw) {
+            n <<- n + 1
+            if (n < 3) stop("creation of server socket failed") else "cluster"
+        },
+        logf = function(...) invisible()
+    )
+    expect_equal(make_cluster(2), "cluster")
+    expect_equal(n, 3)
+    n <- -Inf
+    expect_error(make_cluster(2, tries = 2), "server socket failed")
+})

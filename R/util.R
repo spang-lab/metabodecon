@@ -1478,7 +1478,7 @@ mcmapply <- function(
 #' @author 2026 Tobias Schmidt: initial version.
 get_worker_pool <- function(nw, loadpkg = TRUE, log = TRUE) {
     logf("Creating pool of worker processes")
-    cl <- makeCluster(nw)
+    cl <- make_cluster(nw)
     if (loadpkg) {
         expr <- parse(text = 'attach(asNamespace("metabodecon"))')
         clusterCall(cl, eval, expr)
@@ -1490,6 +1490,21 @@ get_worker_pool <- function(nw, loadpkg = TRUE, log = TRUE) {
         clusterApply(cl, logfiles, sink, append = TRUE, type = "output")
     }
     cl
+}
+
+#' @noRd
+#' @description
+#' Like [parallel::makeCluster()], but tries again if the cluster cannot be
+#' created. The port for the workers is chosen at random and can be taken by
+#' another process, in which case a further attempt picks another port.
+#' @author 2026 Tobias Schmidt: initial version.
+make_cluster <- function(nw, tries = 5) {
+    for (i in seq_len(tries)) {
+        cl <- tryCatch(makeCluster(nw), error = function(e) e)
+        if (!inherits(cl, "error")) return(cl)
+        logf("Creating the worker pool failed (attempt %d of %d)", i, tries)
+    }
+    stop(cl)
 }
 
 #' @noRd
