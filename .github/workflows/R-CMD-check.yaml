@@ -27,13 +27,12 @@ jobs:
           - {os: ubuntu-latest,  r: 'oldrel-4', test: 'fast'}
           - {os: macos-latest,   r: 'release',  test: 'all'}
           - {os: windows-latest, r: 'release',  test: 'all'}
-          - {os: windows-latest, r: 'oldrel-4', test: 'fast'}
     # NB: RUN_SLOW_TESTS is intentionally NOT set at the job level; the
     # per-step config below enables it only for the `all`/`nobioc` runs. The
     # slow, network-dependent tests (75 MB example-datasets download, etc.) are
     # thus exercised on at least one runner per OS -- ubuntu (all + nobioc),
     # macOS (release, all) and windows (release, all) -- while the remaining
-    # `fast` jobs (ubuntu devel/oldrel, windows oldrel-4) skip them. Download
+    # `fast` jobs (ubuntu devel/oldrel) skip them. Download
     # failures skip gracefully via skip_if_no_example_datasets(), so the slow
     # jobs do not flake on transient network errors.
     env:
@@ -59,14 +58,10 @@ jobs:
           use-public-rspm: true
           extra-repositories: https://spang-lab.r-universe.dev
 
-      # On Windows with oldrel-4 there is no binary of the optional Rust backend
-      # 'mdrb', and building it from source fails at link time (the Rust
-      # toolchain of the runner needs a newer linker than Rtools42 provides).
-      # So 'mdrb' is ignored there; its tests skip themselves.
       - name: Set up R Dependencies
         uses: r-lib/actions/setup-r-dependencies@v2
         with:
-          extra-packages: "${{ (runner.os == 'Windows' && matrix.config.r == 'oldrel-4') && 'any::rcmdcheck, mdrb=?ignore' || 'any::rcmdcheck' }}"
+          extra-packages: any::rcmdcheck
           needs: check
 
       # The Rust backend 'mdrb' is optional. R-Universe ships pre-built
