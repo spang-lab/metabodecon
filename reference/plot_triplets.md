@@ -73,10 +73,10 @@ plot_triplets(sim_decon, out_dir = png_dir, ask = FALSE)
 #> Plot triplets of sim_01
 #> Plot triplets of sim_02
 dir(png_dir, full.names = TRUE)
-#> [1] "/tmp/Rtmpv8YN8u/metabodecon/sim_decon/pngs/sim_01_lorentz_curves.png"    
-#> [2] "/tmp/Rtmpv8YN8u/metabodecon/sim_decon/pngs/sim_01_peak_triplets.png"     
-#> [3] "/tmp/Rtmpv8YN8u/metabodecon/sim_decon/pngs/sim_01_sum_lorentz_curves.png"
-#> [4] "/tmp/Rtmpv8YN8u/metabodecon/sim_decon/pngs/sim_02_lorentz_curves.png"    
-#> [5] "/tmp/Rtmpv8YN8u/metabodecon/sim_decon/pngs/sim_02_peak_triplets.png"     
-#> [6] "/tmp/Rtmpv8YN8u/metabodecon/sim_decon/pngs/sim_02_sum_lorentz_curves.png"
+#> [1] "/tmp/RtmpIm2CA0/metabodecon/sim_decon/pngs/sim_01_lorentz_curves.png"    
+#> [2] "/tmp/RtmpIm2CA0/metabodecon/sim_decon/pngs/sim_01_peak_triplets.png"     
+#> [3] "/tmp/RtmpIm2CA0/metabodecon/sim_decon/pngs/sim_01_sum_lorentz_curves.png"
+#> [4] "/tmp/RtmpIm2CA0/metabodecon/sim_decon/pngs/sim_02_lorentz_curves.png"    
+#> [5] "/tmp/RtmpIm2CA0/metabodecon/sim_decon/pngs/sim_02_peak_triplets.png"     
+#> [6] "/tmp/RtmpIm2CA0/metabodecon/sim_decon/pngs/sim_02_sum_lorentz_curves.png"
 ```

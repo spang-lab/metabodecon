@@ -81,24 +81,24 @@ print(sim)
 #> sim_15 (2048 datapoints from 3.28 - 3.59 ppm)
 #> sim_16 (2048 datapoints from 3.28 - 3.59 ppm)
 decon <- deconvolute(sim[[1]], sfr = c(3.55, 3.35))
-#> 2026-12-01 16:31:35.40 Starting deconvolution of 1 spectrum using 1 worker
-#> 2026-12-01 16:31:35.40 Starting deconvolution of sim_01 using R (legacy) backend
-#> 2026-12-01 16:31:35.40 Removing water signal
-#> 2026-12-01 16:31:35.40 Removing negative signals
-#> 2026-12-01 16:31:35.40 Smoothing signals
-#> 2026-12-01 16:31:35.41 Starting peak selection
-#> 2026-12-01 16:31:35.41 Detected 314 peaks
-#> 2026-12-01 16:31:35.41 Removing peaks with low scores
-#> 2026-12-01 16:31:35.41 Removed 287 peaks
-#> 2026-12-01 16:31:35.41 Initializing Lorentz curves
-#> 2026-12-01 16:31:35.41 MSE at peak tiplet positions: 4.0838805770844048836921
-#> 2026-12-01 16:31:35.41 Refining Lorentz Curves
-#> 2026-12-01 16:31:35.41 MSE at peak tiplet positions: 0.1609359876216345797140
-#> 2026-12-01 16:31:35.41 MSE at peak tiplet positions: 0.0228015051613790278862
-#> 2026-12-01 16:31:35.41 MSE at peak tiplet positions: 0.0071638016610617982066
-#> 2026-12-01 16:31:35.42 Formatting return object as decon2
-#> 2026-12-01 16:31:35.42 Finished deconvolution of sim_01
-#> 2026-12-01 16:31:35.42 Finished deconvolution of 1 spectrum in 0.013 secs
+#> 2026-12-03 20:11:26.15 Starting deconvolution of 1 spectrum using 1 worker
+#> 2026-12-03 20:11:26.15 Starting deconvolution of sim_01 using R (legacy) backend
+#> 2026-12-03 20:11:26.15 Removing water signal
+#> 2026-12-03 20:11:26.15 Removing negative signals
+#> 2026-12-03 20:11:26.15 Smoothing signals
+#> 2026-12-03 20:11:26.16 Starting peak selection
+#> 2026-12-03 20:11:26.16 Detected 314 peaks
+#> 2026-12-03 20:11:26.16 Removing peaks with low scores
+#> 2026-12-03 20:11:26.16 Removed 287 peaks
+#> 2026-12-03 20:11:26.16 Initializing Lorentz curves
+#> 2026-12-03 20:11:26.16 MSE at peak tiplet positions: 4.0838805770844048836921
+#> 2026-12-03 20:11:26.16 Refining Lorentz Curves
+#> 2026-12-03 20:11:26.16 MSE at peak tiplet positions: 0.1609359876216345797140
+#> 2026-12-03 20:11:26.16 MSE at peak tiplet positions: 0.0228015051613790278862
+#> 2026-12-03 20:11:26.17 MSE at peak tiplet positions: 0.0071638016610617982066
+#> 2026-12-03 20:11:26.17 Formatting return object as decon2
+#> 2026-12-03 20:11:26.17 Finished deconvolution of sim_01
+#> 2026-12-03 20:11:26.17 Finished deconvolution of 1 spectrum in 0.017 secs
 print(decon)
 #> decon2 object (2048 dp, 3.6 to 3.3 ppm, 27 peaks)
 ```

@@ -75,40 +75,40 @@ is_spectrum(s1, check_contents = TRUE) # TRUE
 #> [1] TRUE
 
 dd <- deconvolute(ss, sfr = c(3.55, 3.35))
-#> 2026-12-01 16:31:31.65 Starting deconvolution of 2 spectra using 1 worker
-#> 2026-12-01 16:31:31.65 Starting deconvolution of sim_01 using R (legacy) backend
-#> 2026-12-01 16:31:31.65 Removing water signal
-#> 2026-12-01 16:31:31.65 Removing negative signals
-#> 2026-12-01 16:31:31.65 Smoothing signals
-#> 2026-12-01 16:31:31.65 Starting peak selection
-#> 2026-12-01 16:31:31.65 Detected 314 peaks
-#> 2026-12-01 16:31:31.65 Removing peaks with low scores
-#> 2026-12-01 16:31:31.65 Removed 287 peaks
-#> 2026-12-01 16:31:31.65 Initializing Lorentz curves
-#> 2026-12-01 16:31:31.65 MSE at peak tiplet positions: 4.0838805770844048836921
-#> 2026-12-01 16:31:31.66 Refining Lorentz Curves
-#> 2026-12-01 16:31:31.66 MSE at peak tiplet positions: 0.1609359876216345797140
-#> 2026-12-01 16:31:31.66 MSE at peak tiplet positions: 0.0228015051613790278862
-#> 2026-12-01 16:31:31.66 MSE at peak tiplet positions: 0.0071638016610617982066
-#> 2026-12-01 16:31:31.66 Formatting return object as decon2
-#> 2026-12-01 16:31:31.66 Finished deconvolution of sim_01
-#> 2026-12-01 16:31:31.66 Starting deconvolution of sim_02 using R (legacy) backend
-#> 2026-12-01 16:31:31.66 Removing water signal
-#> 2026-12-01 16:31:31.66 Removing negative signals
-#> 2026-12-01 16:31:31.66 Smoothing signals
-#> 2026-12-01 16:31:31.67 Starting peak selection
-#> 2026-12-01 16:31:31.67 Detected 316 peaks
-#> 2026-12-01 16:31:31.67 Removing peaks with low scores
-#> 2026-12-01 16:31:31.67 Removed 286 peaks
-#> 2026-12-01 16:31:31.67 Initializing Lorentz curves
-#> 2026-12-01 16:31:31.67 MSE at peak tiplet positions: 3.8338943428876719465848
-#> 2026-12-01 16:31:31.67 Refining Lorentz Curves
-#> 2026-12-01 16:31:31.67 MSE at peak tiplet positions: 0.1289481941626757499630
-#> 2026-12-01 16:31:31.67 MSE at peak tiplet positions: 0.0135651899090413925741
-#> 2026-12-01 16:31:31.67 MSE at peak tiplet positions: 0.0025556755331531126781
-#> 2026-12-01 16:31:31.67 Formatting return object as decon2
-#> 2026-12-01 16:31:31.67 Finished deconvolution of sim_02
-#> 2026-12-01 16:31:31.68 Finished deconvolution of 2 spectra in 0.026 secs
+#> 2026-12-03 20:11:21.20 Starting deconvolution of 2 spectra using 1 worker
+#> 2026-12-03 20:11:21.20 Starting deconvolution of sim_01 using R (legacy) backend
+#> 2026-12-03 20:11:21.20 Removing water signal
+#> 2026-12-03 20:11:21.20 Removing negative signals
+#> 2026-12-03 20:11:21.20 Smoothing signals
+#> 2026-12-03 20:11:21.20 Starting peak selection
+#> 2026-12-03 20:11:21.20 Detected 314 peaks
+#> 2026-12-03 20:11:21.20 Removing peaks with low scores
+#> 2026-12-03 20:11:21.20 Removed 287 peaks
+#> 2026-12-03 20:11:21.20 Initializing Lorentz curves
+#> 2026-12-03 20:11:21.21 MSE at peak tiplet positions: 4.0838805770844048836921
+#> 2026-12-03 20:11:21.21 Refining Lorentz Curves
+#> 2026-12-03 20:11:21.21 MSE at peak tiplet positions: 0.1609359876216345797140
+#> 2026-12-03 20:11:21.21 MSE at peak tiplet positions: 0.0228015051613790278862
+#> 2026-12-03 20:11:21.21 MSE at peak tiplet positions: 0.0071638016610617982066
+#> 2026-12-03 20:11:21.21 Formatting return object as decon2
+#> 2026-12-03 20:11:21.21 Finished deconvolution of sim_01
+#> 2026-12-03 20:11:21.21 Starting deconvolution of sim_02 using R (legacy) backend
+#> 2026-12-03 20:11:21.21 Removing water signal
+#> 2026-12-03 20:11:21.21 Removing negative signals
+#> 2026-12-03 20:11:21.21 Smoothing signals
+#> 2026-12-03 20:11:21.22 Starting peak selection
+#> 2026-12-03 20:11:21.22 Detected 316 peaks
+#> 2026-12-03 20:11:21.22 Removing peaks with low scores
+#> 2026-12-03 20:11:21.22 Removed 286 peaks
+#> 2026-12-03 20:11:21.22 Initializing Lorentz curves
+#> 2026-12-03 20:11:21.22 MSE at peak tiplet positions: 3.8338943428876719465848
+#> 2026-12-03 20:11:21.22 Refining Lorentz Curves
+#> 2026-12-03 20:11:21.22 MSE at peak tiplet positions: 0.1289481941626757499630
+#> 2026-12-03 20:11:21.23 MSE at peak tiplet positions: 0.0135651899090413925741
+#> 2026-12-03 20:11:21.23 MSE at peak tiplet positions: 0.0025556755331531126781
+#> 2026-12-03 20:11:21.23 Formatting return object as decon2
+#> 2026-12-03 20:11:21.23 Finished deconvolution of sim_02
+#> 2026-12-03 20:11:21.23 Finished deconvolution of 2 spectra in 0.034 secs
 d1 <- dd[[1]]
 is_decons0(dd) # FALSE
 #> [1] FALSE

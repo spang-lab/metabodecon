@@ -63,21 +63,21 @@ check_mdrb()
 # depending on your system, might involve updating or installing
 # Rust toolchain components.
 check_mdrb_deps(verbose = TRUE)
-#> 2026-12-01 16:31:25.00 Checking R version...
-#> 2026-12-01 16:31:25.00 Checking if buildtools exist...
+#> 2026-12-03 20:11:13.75 Checking R version...
+#> 2026-12-03 20:11:13.75 Checking if buildtools exist...
 #> Trying to compile a simple C file
 #> Running /opt/R/4.6.2/lib/R/bin/R CMD SHLIB foo.c
 #> using C compiler: ‘gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
 #> gcc -I"/opt/R/4.6.2/lib/R/include" -DNDEBUG -DR_NO_REMAP  -I/usr/local/include    -fpic  -g -O2  -c foo.c -o foo.o
 #> gcc -shared -L/opt/R/4.6.2/lib/R/lib -L/usr/local/lib -o foo.so foo.o -L/opt/R/4.6.2/lib/R/lib -lR
 #> 
-#> 2026-12-01 16:31:25.16 Checking cargo version...
-#> 2026-12-01 16:31:25.71 Checking rustc version...
-#> 2026-12-01 16:31:25.81 Done
+#> 2026-12-03 20:11:13.95 Checking cargo version...
+#> 2026-12-03 20:11:13.97 Checking rustc version...
+#> 2026-12-03 20:11:13.98 Done
 #>                check passed                                       comment
 #> r           R >= 4.2   TRUE                              Current: R 4.6.2
 #> rtools  Rtools exist   TRUE         Testcall: pkgbuild::has_build_tools()
-#> cargo  cargo >= 1.80   TRUE Current: cargo 1.100.0 (3acc79c0c 2026-11-05)
-#> rustc  rustc >= 1.80   TRUE Current: rustc 1.100.0 (0ef1bc386 2026-11-09)
+#> cargo  cargo >= 1.80   TRUE Current: cargo 1.100.1 (3acc79c0c 2026-11-05)
+#> rustc  rustc >= 1.80   TRUE Current: rustc 1.100.1 (20ddd0171 2026-11-25)
 # }
 ```

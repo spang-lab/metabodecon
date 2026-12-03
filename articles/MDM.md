@@ -246,9 +246,9 @@ aligns them against the reference spectrum stored in the model:
 preds <- predict(mdm_tuned, spectra_te, type = "all", verbosity = 0)
 ```
 
-    ## 2026-12-01 16:31:51.84 Deconvoluting 13 spectra with 1 nworkers
-    ## 2026-12-01 16:31:51.92 Aligning spectra with 1 nworkers
-    ## 2026-12-01 16:31:52.11 Predicting with s=lambda.min
+    ## 2026-12-03 20:11:47.18 Deconvoluting 13 spectra with 1 nworkers
+    ## 2026-12-03 20:11:47.28 Aligning spectra with 1 nworkers
+    ## 2026-12-03 20:11:47.35 Predicting with s=lambda.min
 
 ``` r
 

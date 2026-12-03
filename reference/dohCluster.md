@@ -84,9 +84,9 @@ if (all(deps_installed)) {
     )
     str(hclObj, 1)
 }
-#> 2026-12-01 16:31:27.56 Running dohCluster with maxShift = 100 on 2 spectra
-#> 2026-12-01 16:31:27.56 Aligning spectrum 1/2
-#> 2026-12-01 16:31:27.56 Finished dohCluster in 0.0 s
+#> 2026-12-03 20:11:16.28 Running dohCluster with maxShift = 100 on 2 spectra
+#> 2026-12-03 20:11:16.28 Aligning spectrum 1/2
+#> 2026-12-03 20:11:16.28 Finished dohCluster in 0.0 s
 #> List of 2
 #>  $ Y           : num [1:2, 1:2048] 0.0122 0.0105 0.0122 0.0106 0.0122 ...
 #>  $ new_peakList:List of 2

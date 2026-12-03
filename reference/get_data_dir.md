@@ -47,11 +47,11 @@ Path to the directory storing the example files.
 
 ``` r
 x <- get_data_dir("urine")                     # Deprecated
-#> Warning: /tmp/Rtmpv8YN8u/metabodecon/data does not exist. Please call `download_example_datasets()` first.
-#> Warning: /tmp/Rtmpv8YN8u/metabodecon/data/example_datasets/bruker/urine does not exist. Please call `download_example_datasets(extract = TRUE)` first.
+#> Warning: /tmp/RtmpIm2CA0/metabodecon/data does not exist. Please call `download_example_datasets()` first.
+#> Warning: /tmp/RtmpIm2CA0/metabodecon/data/example_datasets/bruker/urine does not exist. Please call `download_example_datasets(extract = TRUE)` first.
 y <- datadir("example_datasets/bruker/urine")  # Preferred
-#> Warning: /tmp/Rtmpv8YN8u/metabodecon/data/example_datasets/bruker/urine does not exist. Please call `download_example_datasets()` first.
+#> Warning: /tmp/RtmpIm2CA0/metabodecon/data/example_datasets/bruker/urine does not exist. Please call `download_example_datasets()` first.
 cat(x, y, sep = "\n")
-#> /tmp/Rtmpv8YN8u/metabodecon/data/example_datasets/bruker/urine
-#> /tmp/Rtmpv8YN8u/metabodecon/data/example_datasets/bruker/urine
+#> /tmp/RtmpIm2CA0/metabodecon/data/example_datasets/bruker/urine
+#> /tmp/RtmpIm2CA0/metabodecon/data/example_datasets/bruker/urine
 ```
